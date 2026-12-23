@@ -1,5 +1,9 @@
 # Dev Quality Gates
 
+> **Reference fork.** This is `alexvlasov`'s fork of [mokevnin/dev-quality-gates](https://github.com/mokevnin/dev-quality-gates). The tool selection, research and recommendations originate from that upstream project and its contributors; they are not independent evaluations by the fork owner.
+>
+> The upstream documentation is preserved below. Its review dates and maintenance workflow describe the upstream project; this fork may lag behind it. Consult upstream for the current recommendations.
+
 An opinionated, continuously curated list of tools for **enforcing** software development standards.
 
 Dev Quality Gates is not an Awesome List. It does not list every linter for every language. For each job it recommends one tool (rarely two) and says what it does.
